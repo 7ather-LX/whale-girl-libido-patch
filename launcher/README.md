@@ -20,7 +20,7 @@
 
 ```powershell
 # 先取上游 4.1.2
-git clone --branch v4.1.2 https://github.com/Banan1cee/whale_girl.git whale_girl
+git clone --branch v4.1.2 https://github.com/whalegirl12/whale_girl.git whale_girl
 # 将本仓库 launcher/ 下三个页面与 MainWindow 导航改动合入上游 launcher
 dotnet publish launcher/WhaleLauncher.csproj -c Release -o out `
   -p:PublishSingleFile=false -p:SelfContained=false

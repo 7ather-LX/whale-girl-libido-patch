@@ -3,7 +3,7 @@
 本仓库是 **鲸鲸 / Whale Girl** 的外挂补丁，不是独立软件。
 
 - 基础软件：**鲸鲸 / Whale Girl**，作者 **Banan1ce_up**（GitHub [@Banan1cee](https://github.com/Banan1cee)），
-  仓库 <https://github.com/Banan1cee/whale_girl>，许可 **AGPL-3.0-only**。
+  仓库 <https://github.com/whalegirl12/whale_girl>，许可 **AGPL-3.0-only**。
 - 本补丁：**7ather-LX**，仓库 <https://github.com/7ather-LX/whale-girl-libido-patch>。
 - 功能灵感来源：<https://github.com/amtoki520/dsh-libido-panel>（DSH 面板）。
   原项目未声明许可证；本仓库不包含其代码，状态规则与界面为独立重写。
