@@ -16,7 +16,7 @@
 - 安装器基础版本提示改为 4.3.1；
 - README / NOTICE 中的基础软件仓库地址改为新仓库
 
-  <https://github.com/whalegirl12/whale_girl>
+  <https://github.com/Banan1cee/whale_girl>
 
 ## 安装
 
