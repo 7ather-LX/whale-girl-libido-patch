@@ -2,6 +2,6 @@
 
 module.exports = {
   name: 'whale-libido-patch',
-  version: '1.0.6',
-  base: '4.6.4',
+  version: '1.0.7',
+  base: '4.6.4.1',
 };
